@@ -1,0 +1,247 @@
+geocode,municipio,mesorregiao,regiao_intermediaria,regiao_imediata,populacao_2022,esg_total,esg_rede,esg_fossa_septica,esg_fossa_rudimentar,esg_vala,esg_rio_lago,esg_outra_forma,esg_sem_banheiro,agua_total,agua_rede_geral,pct_esgoto_rede,pct_esgoto_adequado,pct_esgoto_precario,pct_agua_rede,latitude,longitude,no_recorte
+5200050,Abadia de Goiás,Centro Goiano,Goiânia,Goiânia,19128,18715,2983,2163,13501,39,0,27,2,18715,11557,15.94,27.5,72.5,61.75,,,False
+5200100,Abadiânia,Leste Goiano,Goiânia,Anápolis,17232,16924,9389,2616,4857,22,5,31,4,16924,10899,55.48,70.93,29.07,64.4,,,False
+5200134,Acreúna,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,21568,21318,7089,7840,6376,1,0,8,4,21318,14668,33.25,70.03,29.97,68.81,,,False
+5200159,Adelândia,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,2297,2278,9,1131,1138,0,0,0,0,2278,1887,0.4,50.04,49.96,82.84,,,False
+5200175,Água Fria de Goiás,Leste Goiano,Luziânia - Águas Lindas de Goiás,Flores de Goiás,4954,4911,88,411,4379,13,3,13,4,4911,3064,1.79,10.16,89.84,62.39,,,False
+5200209,Água Limpa,Sul Goiano,Itumbiara,Caldas Novas-Morrinhos,1858,1842,23,357,1458,4,0,0,0,1842,1398,1.25,20.63,79.37,75.9,,,False
+5200258,Águas Lindas de Goiás,Leste Goiano,Luziânia - Águas Lindas de Goiás,Águas Lindas de Goiás,225693,225263,111935,50772,62247,145,20,114,30,225263,212047,49.69,72.23,27.77,94.13,-15.7558,-48.2857,True
+5200308,Alexânia,Leste Goiano,Goiânia,Anápolis,27008,26893,603,4262,21974,31,5,13,5,26893,20387,2.24,18.09,81.91,75.81,,,False
+5200506,Aloândia,Sul Goiano,Itumbiara,Itumbiara,1973,1968,43,510,1267,144,0,0,4,1968,1663,2.18,28.1,71.9,84.5,,,False
+5200555,Alto Horizonte,Norte Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,6072,6052,1479,1441,3118,8,0,6,0,6052,5301,24.44,48.25,51.75,87.59,,,False
+5200605,Alto Paraíso de Goiás,Norte Goiano,Luziânia - Águas Lindas de Goiás,Flores de Goiás,10306,10013,110,4955,4744,11,0,182,11,10013,7269,1.1,50.58,49.42,72.6,,,False
+5200803,Alvorada do Norte,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,8446,8444,3620,2302,2481,16,0,15,10,8444,7316,42.87,70.13,29.87,86.64,,,False
+5200829,Amaralina,Norte Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,3268,3259,24,784,2364,4,0,63,20,3259,1494,0.74,24.79,75.21,45.84,,,False
+5200852,Americano do Brasil,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,5259,5247,512,1406,3318,11,0,0,0,5247,4674,9.76,36.55,63.45,89.08,,,False
+5200902,Amorinópolis,Centro Goiano,São Luís de Montes Belos - Iporá,Iporá,3007,2998,29,1110,1843,10,4,1,1,2998,2263,0.97,37.99,62.01,75.48,,,False
+5201108,Anápolis,Centro Goiano,Goiânia,Anápolis,398869,397062,250355,81075,64195,51,970,387,29,397062,355140,63.05,83.47,16.53,89.44,-16.2906,-48.9729,True
+5201207,Anhanguera,Sul Goiano,Goiânia,Catalão,924,924,18,906,0,0,0,0,0,924,869,1.95,100.0,0.0,94.05,,,False
+5201306,Anicuns,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,18503,18459,7211,3564,7667,6,4,7,0,18459,15381,39.06,58.37,41.63,83.33,,,False
+5201405,Aparecida de Goiânia,Centro Goiano,Goiânia,Goiânia,527796,522397,305781,121411,94942,75,10,148,30,522397,368410,58.53,81.78,18.22,70.52,-16.81,-49.2625,True
+5201454,Aparecida do Rio Doce,Sul Goiano,Rio Verde,Rio Verde,2907,2872,2174,52,635,1,10,0,0,2872,2211,75.7,77.51,22.49,76.98,,,False
+5201504,Aporé,Sul Goiano,Rio Verde,Jataí-Mineiros,4325,4318,325,443,3539,11,0,0,0,4318,3262,7.53,17.79,82.21,75.54,,,False
+5201603,Araçu,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,3799,3759,74,616,3063,2,0,4,0,3759,3199,1.97,18.36,81.64,85.1,,,False
+5201702,Aragarças,Noroeste Goiano,São Luís de Montes Belos - Iporá,Iporá,18390,18193,479,6581,11071,25,1,33,3,18193,17258,2.63,38.81,61.19,94.86,,,False
+5201801,Aragoiânia,Centro Goiano,Goiânia,Goiânia,11890,11846,408,263,11142,19,2,12,0,11846,6866,3.44,5.66,94.34,57.96,,,False
+5202155,Araguapaz,Noroeste Goiano,Goiânia,Goiás - Itapuranga,7153,7130,3241,1083,2797,7,1,1,0,7130,4560,45.46,60.65,39.35,63.96,,,False
+5202353,Arenópolis,Noroeste Goiano,São Luís de Montes Belos - Iporá,Iporá,2946,2946,90,1508,1338,7,0,3,0,2946,1836,3.05,54.24,45.76,62.32,,,False
+5202502,Aruanã,Noroeste Goiano,Goiânia,Goiás - Itapuranga,8300,8224,2683,2574,2934,18,0,10,5,8224,5033,32.62,63.92,36.08,61.2,,,False
+5202601,Aurilândia,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,3284,3266,95,142,3024,2,2,1,0,3266,2604,2.91,7.26,92.74,79.73,,,False
+5202809,Avelinópolis,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,2868,2868,38,1005,1822,3,0,0,0,2868,2045,1.32,36.37,63.63,71.3,,,False
+5203104,Baliza,Noroeste Goiano,São Luís de Montes Belos - Iporá,Iporá,3351,3341,20,1864,1305,2,130,19,1,3341,1207,0.6,56.39,43.61,36.13,,,False
+5203203,Barro Alto,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,10371,10316,260,3111,6908,17,0,18,2,10316,8883,2.52,32.68,67.32,86.11,,,False
+5203302,Bela Vista de Goiás,Centro Goiano,Goiânia,Goiânia,34445,34320,13713,8227,12325,45,2,6,2,34320,22393,39.96,63.93,36.07,65.25,,,False
+5203401,Bom Jardim de Goiás,Noroeste Goiano,São Luís de Montes Belos - Iporá,Iporá,7826,7780,2589,102,5059,13,6,7,4,7780,5254,33.28,34.59,65.41,67.53,,,False
+5203500,Bom Jesus de Goiás,Sul Goiano,Itumbiara,Itumbiara,23958,23831,21202,1310,1316,0,0,0,3,23831,19595,88.97,94.47,5.53,82.22,,,False
+5203559,Bonfinópolis,Centro Goiano,Goiânia,Goiânia,10296,10257,150,1380,8723,4,0,0,0,10257,9061,1.46,14.92,85.08,88.34,,,False
+5203575,Bonópolis,Norte Goiano,Porangatu - Uruaçu,Porangatu,3299,3282,295,477,2493,8,0,3,6,3282,1657,8.99,23.52,76.48,50.49,,,False
+5203609,Brazabrantes,Centro Goiano,Goiânia,Goiânia,3992,3991,34,391,3562,4,0,0,0,3991,3406,0.85,10.65,89.35,85.34,,,False
+5203807,Britânia,Noroeste Goiano,Goiânia,Goiás - Itapuranga,5695,5657,3547,904,1206,0,0,0,0,5657,3496,62.7,78.68,21.32,61.8,,,False
+5203906,Buriti Alegre,Sul Goiano,Itumbiara,Itumbiara,10495,10433,893,3323,6187,6,0,24,0,10433,9582,8.56,40.41,59.59,91.84,,,False
+5203939,Buriti de Goiás,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,2732,2732,602,1450,677,0,2,0,1,2732,2283,22.04,75.11,24.89,83.57,,,False
+5203962,Buritinópolis,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,3145,3141,21,1245,1833,13,0,17,12,3141,2621,0.67,40.31,59.69,83.44,,,False
+5204003,Cabeceiras,Leste Goiano,Luziânia - Águas Lindas de Goiás,Águas Lindas de Goiás,7560,7547,237,1209,6079,6,0,5,11,7547,6140,3.14,19.16,80.84,81.36,,,False
+5204102,Cachoeira Alta,Sul Goiano,Rio Verde,Rio Verde,11513,11344,7404,2183,1684,28,40,4,1,11344,9022,65.27,84.51,15.49,79.53,,,False
+5204201,Cachoeira de Goiás,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,1405,1405,62,2,1339,2,0,0,0,1405,1150,4.41,4.56,95.44,81.85,,,False
+5204250,Cachoeira Dourada,Sul Goiano,Itumbiara,Itumbiara,7782,7771,3496,1387,2846,12,18,11,1,7771,6390,44.99,62.84,37.16,82.23,,,False
+5204300,Caçu,Sul Goiano,Rio Verde,Rio Verde,13774,13703,11044,310,2319,5,15,10,0,13703,10660,80.6,82.86,17.14,77.79,,,False
+5204409,Caiapônia,Sul Goiano,Rio Verde,Jataí-Mineiros,16513,16409,11713,499,4115,35,11,31,5,16409,12525,71.38,74.42,25.58,76.33,,,False
+5204508,Caldas Novas,Sul Goiano,Itumbiara,Caldas Novas-Morrinhos,98622,98234,42945,43399,11227,29,530,67,37,98234,87360,43.72,87.9,12.1,88.93,,,False
+5204557,Caldazinha,Centro Goiano,Goiânia,Goiânia,4507,4503,41,851,3608,1,0,0,2,4503,2561,0.91,19.81,80.19,56.87,,,False
+5204607,Campestre de Goiás,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,3755,3751,17,2805,920,4,0,2,3,3751,2698,0.45,75.23,24.77,71.93,,,False
+5204656,Campinaçu,Norte Goiano,Porangatu - Uruaçu,Porangatu,3708,3708,6,832,2845,4,0,6,15,3708,2333,0.16,22.6,77.4,62.92,,,False
+5204706,Campinorte,Norte Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,12510,12489,116,4576,7788,0,0,8,1,12489,9539,0.93,37.57,62.43,76.38,,,False
+5204805,Campo Alegre de Goiás,Sul Goiano,Goiânia,Catalão,7422,7397,372,1156,5817,37,13,0,2,7397,5548,5.03,20.66,79.34,75.0,,,False
+5204854,Campo Limpo de Goiás,Centro Goiano,Goiânia,Anápolis,8081,8062,89,7415,553,5,0,0,0,8062,6252,1.1,93.08,6.92,77.55,,,False
+5204904,Campos Belos,Norte Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,18108,17996,12580,1563,3760,9,53,12,19,17996,16167,69.9,78.59,21.41,89.84,,,False
+5204953,Campos Verdes,Norte Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,4005,4003,30,458,3507,6,0,0,2,4003,2705,0.75,12.19,87.81,67.57,,,False
+5205000,Carmo do Rio Verde,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,9710,9680,47,8140,1477,3,4,3,6,9680,7968,0.49,84.58,15.42,82.31,,,False
+5205059,Castelândia,Sul Goiano,Rio Verde,Rio Verde,2985,2970,33,1497,1440,0,0,0,0,2970,2448,1.11,51.52,48.48,82.42,,,False
+5205109,Catalão,Sul Goiano,Goiânia,Catalão,114427,113909,68945,22456,22412,25,18,51,2,113909,107695,60.53,80.24,19.76,94.54,-17.9309,-47.6649,True
+5205208,Caturaí,Centro Goiano,Goiânia,Goiânia,5184,5178,176,3344,1654,0,0,4,0,5178,3954,3.4,67.98,32.02,76.36,,,False
+5205307,Cavalcante,Norte Goiano,Luziânia - Águas Lindas de Goiás,Flores de Goiás,9583,9548,179,1000,6952,24,3,258,1132,9548,5827,1.87,12.35,87.65,61.03,,,False
+5205406,Ceres,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,22046,21937,16723,1730,3420,1,33,28,2,21937,20518,76.23,84.12,15.88,93.53,,,False
+5205455,Cezarina,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,8090,8086,1709,3478,2883,16,0,0,0,8086,6421,21.14,64.15,35.85,79.41,,,False
+5205471,Chapadão do Céu,Sul Goiano,Rio Verde,Jataí-Mineiros,12870,12840,9888,2493,434,9,2,14,0,12840,11742,77.01,96.43,3.57,91.45,,,False
+5205497,Cidade Ocidental,Leste Goiano,Luziânia - Águas Lindas de Goiás,Luziânia,91767,91614,29225,39884,22450,16,0,27,12,91614,86452,31.9,75.43,24.57,94.37,,,False
+5205513,Cocalzinho de Goiás,Leste Goiano,Luziânia - Águas Lindas de Goiás,Águas Lindas de Goiás,25016,24853,1829,7001,15985,20,0,13,5,24853,16572,7.36,35.53,64.47,66.68,,,False
+5205521,Colinas do Sul,Norte Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,4030,4013,47,1938,1931,48,0,8,41,4013,2829,1.17,49.46,50.54,70.5,,,False
+5205703,Córrego do Ouro,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,2454,2454,12,855,1586,1,0,0,0,2454,1522,0.49,35.33,64.67,62.02,,,False
+5205802,Corumbá de Goiás,Leste Goiano,Goiânia,Anápolis,10562,10351,131,2802,7366,34,4,13,1,10351,6938,1.27,28.34,71.66,67.03,,,False
+5205901,Corumbaíba,Sul Goiano,Itumbiara,Caldas Novas-Morrinhos,9164,9103,6538,741,1810,3,4,6,1,9103,7309,71.82,79.96,20.04,80.29,,,False
+5206206,Cristalina,Leste Goiano,Luziânia - Águas Lindas de Goiás,Luziânia,62337,62083,22525,13125,25859,41,0,514,19,62083,40497,36.28,57.42,42.58,65.23,,,False
+5206305,Cristianópolis,Sul Goiano,Itumbiara,Piracanjuba,3504,3477,510,1699,1257,3,3,2,3,3477,2896,14.67,63.53,36.47,83.29,,,False
+5206404,Crixás,Noroeste Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,17065,17006,252,1821,14722,44,4,122,41,17006,11302,1.48,12.19,87.81,66.46,,,False
+5206503,Cromínia,Sul Goiano,Itumbiara,Piracanjuba,3883,3879,109,739,3026,1,0,2,2,3879,3045,2.81,21.86,78.14,78.5,,,False
+5206602,Cumari,Sul Goiano,Goiânia,Catalão,2927,2908,1974,19,905,10,0,0,0,2908,2312,67.88,68.54,31.46,79.5,,,False
+5206701,Damianópolis,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,3770,3768,74,40,3630,0,0,15,9,3768,2755,1.96,3.03,96.97,73.12,,,False
+5206800,Damolândia,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,2724,2717,20,373,2322,0,0,1,1,2717,2188,0.74,14.46,85.54,80.53,,,False
+5206909,Davinópolis,Sul Goiano,Goiânia,Catalão,1902,1899,99,28,1772,0,0,0,0,1899,1492,5.21,6.69,93.31,78.57,,,False
+5207105,Diorama,Noroeste Goiano,São Luís de Montes Belos - Iporá,Iporá,2062,2054,4,1056,989,4,0,0,1,2054,1400,0.19,51.61,48.39,68.16,,,False
+5207253,Doverlândia,Sul Goiano,Rio Verde,Jataí-Mineiros,6956,6939,72,2848,3993,13,4,6,3,6939,4954,1.04,42.08,57.92,71.39,,,False
+5207352,Edealina,Sul Goiano,Itumbiara,Piracanjuba,4001,3981,42,633,3306,0,0,0,0,3981,2933,1.06,16.96,83.04,73.67,,,False
+5207402,Edéia,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,11747,11640,9373,946,1316,1,0,1,3,11640,9832,80.52,88.65,11.35,84.47,,,False
+5207501,Estrela do Norte,Norte Goiano,Porangatu - Uruaçu,Porangatu,3205,3205,11,24,3169,0,0,0,1,3205,2526,0.34,1.09,98.91,78.81,,,False
+5207535,Faina,Noroeste Goiano,Goiânia,Goiás - Itapuranga,7070,7036,16,347,6612,15,2,8,36,7036,3917,0.23,5.16,94.84,55.67,,,False
+5207600,Fazenda Nova,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,5877,5864,35,124,5685,8,3,2,7,5864,3853,0.6,2.71,97.29,65.71,,,False
+5207808,Firminópolis,Centro Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,10419,10359,78,3817,6456,2,0,5,1,10359,8868,0.75,37.6,62.4,85.61,,,False
+5207907,Flores de Goiás,Leste Goiano,Luziânia - Águas Lindas de Goiás,Flores de Goiás,13744,13395,48,1612,11457,40,2,29,207,13395,4449,0.36,12.39,87.61,33.21,,,False
+5208004,Formosa,Leste Goiano,Luziânia - Águas Lindas de Goiás,Águas Lindas de Goiás,115901,114798,82788,12736,19099,48,2,61,64,114798,101647,72.12,83.21,16.79,88.54,-15.3075,-47.2469,True
+5208103,Formoso,Norte Goiano,Porangatu - Uruaçu,Porangatu,4660,4658,20,336,4278,6,0,3,15,4658,3667,0.43,7.64,92.36,78.72,,,False
+5208152,Gameleira de Goiás,Sul Goiano,Goiânia,Anápolis,3456,3455,69,1229,2151,0,1,5,0,3455,1745,2.0,37.57,62.43,50.51,,,False
+5208301,Divinópolis de Goiás,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,4457,4457,57,1045,3317,7,0,26,5,4457,3789,1.28,24.73,75.27,85.01,,,False
+5208400,Goianápolis,Centro Goiano,Goiânia,Anápolis,13967,13876,485,10455,2922,4,1,7,2,13876,11712,3.5,78.84,21.16,84.4,,,False
+5208509,Goiandira,Sul Goiano,Goiânia,Catalão,4973,4958,79,1475,3404,0,0,0,0,4958,4454,1.59,31.34,68.66,89.83,,,False
+5208608,Goianésia,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,73707,73263,59667,5136,8372,15,5,66,2,73263,55039,81.44,88.45,11.55,75.13,,,False
+5208707,Goiânia,Centro Goiano,Goiânia,Goiânia,1437366,1434426,1104081,197544,129586,156,1792,1201,66,1434426,1364419,76.97,90.74,9.26,95.12,-16.6436,-49.2738,True
+5208806,Goianira,Centro Goiano,Goiânia,Goiânia,71916,71826,18468,29699,23617,11,0,27,4,71826,50644,25.71,67.06,32.94,70.51,,,False
+5208905,Goiás,Noroeste Goiano,Goiânia,Goiás - Itapuranga,24071,23919,10748,5100,7873,47,95,42,14,23919,17949,44.93,66.26,33.74,75.04,,,False
+5209101,Goiatuba,Sul Goiano,Itumbiara,Itumbiara,35664,35481,15580,8033,11853,1,1,10,3,35481,29293,43.91,66.55,33.45,82.56,,,False
+5209150,Gouvelândia,Sul Goiano,Rio Verde,Quirinópolis,4390,4381,200,1036,3137,8,0,0,0,4381,2513,4.57,28.21,71.79,57.36,,,False
+5209200,Guapó,Centro Goiano,Goiânia,Goiânia,19545,19530,9129,6073,4294,20,1,9,4,19530,16231,46.74,77.84,22.16,83.11,,,False
+5209291,Guaraíta,Centro Goiano,Goiânia,Goiás - Itapuranga,2188,2188,17,286,1885,0,0,0,0,2188,1335,0.78,13.85,86.15,61.01,,,False
+5209408,Guarani de Goiás,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,4085,4082,51,896,2982,0,5,4,144,4082,2038,1.25,23.2,76.8,49.93,,,False
+5209457,Guarinos,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,2161,2159,108,414,1627,1,0,2,7,2159,1236,5.0,24.18,75.82,57.25,,,False
+5209606,Heitoraí,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,3354,3344,30,1110,2201,0,0,3,0,3344,2341,0.9,34.09,65.91,70.01,,,False
+5209705,Hidrolândia,Centro Goiano,Goiânia,Goiânia,27742,27625,2683,15055,9846,12,1,17,11,27625,13317,9.71,64.21,35.79,48.21,,,False
+5209804,Hidrolina,Centro Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,3545,3543,50,1016,2453,10,0,10,4,3543,2587,1.41,30.09,69.91,73.02,,,False
+5209903,Iaciara,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,10584,10564,272,362,9871,24,6,20,9,10564,8290,2.57,6.0,94.0,78.47,,,False
+5209937,Inaciolândia,Sul Goiano,Rio Verde,Quirinópolis,5954,5886,720,1274,3878,7,0,6,1,5886,4119,12.23,33.88,66.12,69.98,,,False
+5209952,Indiara,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,17061,16997,330,9048,7566,46,0,6,1,16997,14323,1.94,55.17,44.83,84.27,,,False
+5210000,Inhumas,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,52204,51892,31541,15052,5193,3,49,44,10,51892,45096,60.78,89.79,10.21,86.9,,,False
+5210109,Ipameri,Sul Goiano,Goiânia,Catalão,25548,25407,12595,6326,5953,25,477,20,11,25407,21939,49.57,74.47,25.53,86.35,,,False
+5210158,Ipiranga de Goiás,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,2919,2912,27,96,2782,0,1,2,4,2912,1744,0.93,4.22,95.78,59.89,,,False
+5210208,Iporá,Centro Goiano,São Luís de Montes Belos - Iporá,Iporá,35684,35341,16736,7322,11221,12,44,4,2,35341,32254,47.36,68.07,31.93,91.27,,,False
+5210307,Israelândia,Centro Goiano,São Luís de Montes Belos - Iporá,Iporá,2560,2502,68,1800,632,0,0,2,0,2502,1858,2.72,74.66,25.34,74.26,,,False
+5210406,Itaberaí,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,44734,44616,19984,12042,12559,15,4,5,7,44616,34541,44.79,71.78,28.22,77.42,,,False
+5210562,Itaguari,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,4963,4963,118,4718,125,0,0,1,1,4963,4319,2.38,97.44,2.56,87.02,,,False
+5210604,Itaguaru,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,4904,4894,227,1662,3003,2,0,0,0,4894,4199,4.64,38.6,61.4,85.8,,,False
+5210802,Itajá,Sul Goiano,Rio Verde,Rio Verde,4380,4366,3274,347,683,8,51,3,0,4366,3330,74.99,82.94,17.06,76.27,,,False
+5210901,Itapaci,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,21087,21056,681,11595,8655,5,2,113,5,21056,16157,3.23,58.3,41.7,76.73,,,False
+5211008,Itapirapuã,Noroeste Goiano,Goiânia,Goiás - Itapuranga,8007,7979,55,1863,6056,5,0,0,0,7979,5365,0.69,24.04,75.96,67.24,,,False
+5211206,Itapuranga,Centro Goiano,Goiânia,Goiás - Itapuranga,26113,25933,17142,4083,4669,11,2,16,10,25933,19354,66.1,81.85,18.15,74.63,,,False
+5211305,Itarumã,Sul Goiano,Rio Verde,Rio Verde,6101,6069,3879,902,1158,82,35,4,9,6069,3418,63.91,78.78,21.22,56.32,,,False
+5211404,Itauçu,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,7736,7647,5763,877,995,11,0,1,0,7647,6622,75.36,86.83,13.17,86.6,,,False
+5211503,Itumbiara,Sul Goiano,Itumbiara,Itumbiara,107970,107289,101653,2217,3384,1,6,22,6,107289,95579,94.75,96.81,3.19,89.09,-18.3536,-49.4175,True
+5211602,Ivolândia,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,2693,2679,62,507,2092,11,0,2,5,2679,1550,2.31,21.24,78.76,57.86,,,False
+5211701,Jandaia,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,6272,6269,2133,109,3968,10,49,0,0,6269,4668,34.02,35.76,64.24,74.46,,,False
+5211800,Jaraguá,Centro Goiano,Goiânia,Anápolis,45223,45058,11347,14109,19493,16,45,39,9,45058,38341,25.18,56.5,43.5,85.09,,,False
+5211909,Jataí,Sul Goiano,Rio Verde,Jataí-Mineiros,105729,104967,87330,9637,7844,58,56,20,22,104967,94116,83.2,92.38,7.62,89.66,-17.9096,-51.7322,True
+5212006,Jaupaci,Centro Goiano,São Luís de Montes Belos - Iporá,Iporá,2924,2837,470,533,1827,2,0,0,5,2837,2169,16.57,35.35,64.65,76.45,,,False
+5212055,Jesúpolis,Centro Goiano,Goiânia,Anápolis,2123,2123,5,876,1242,0,0,0,0,2123,1751,0.24,41.5,58.5,82.48,,,False
+5212105,Joviânia,Sul Goiano,Itumbiara,Itumbiara,7159,7106,6034,138,929,4,0,1,0,7106,5704,84.91,86.86,13.14,80.27,,,False
+5212204,Jussara,Noroeste Goiano,Goiânia,Goiás - Itapuranga,19620,19491,12107,2300,4856,11,14,201,2,19491,14300,62.12,73.92,26.08,73.37,,,False
+5212253,Lagoa Santa,Sul Goiano,Rio Verde,Rio Verde,1390,1389,1049,5,330,0,4,1,0,1389,1016,75.52,75.88,24.12,73.15,,,False
+5212303,Leopoldo de Bulhões,Centro Goiano,Goiânia,Anápolis,8745,8641,138,503,7868,122,0,5,5,8641,5199,1.6,7.42,92.58,60.17,,,False
+5212501,Luziânia,Leste Goiano,Luziânia - Águas Lindas de Goiás,Luziânia,209129,207911,50470,59307,97671,94,131,194,44,207911,151108,24.27,52.8,47.2,72.68,-16.4818,-47.9916,True
+5212600,Mairipotaba,Sul Goiano,Itumbiara,Piracanjuba,2561,2538,20,2133,383,2,0,0,0,2538,1721,0.79,84.83,15.17,67.81,,,False
+5212709,Mambaí,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,8124,8107,56,727,7301,11,0,8,4,8107,6678,0.69,9.66,90.34,82.37,,,False
+5212808,Mara Rosa,Norte Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,10700,10651,4419,3944,2258,18,0,11,1,10651,8044,41.49,78.52,21.48,75.52,,,False
+5212907,Marzagão,Sul Goiano,Itumbiara,Caldas Novas-Morrinhos,2758,2758,13,2711,34,0,0,0,0,2758,2377,0.47,98.77,1.23,86.19,,,False
+5212956,Matrinchã,Noroeste Goiano,Goiânia,Goiás - Itapuranga,4042,4024,586,1865,1549,19,0,3,2,4024,2832,14.56,60.91,39.09,70.38,,,False
+5213004,Maurilândia,Sul Goiano,Rio Verde,Rio Verde,10304,10203,460,1846,7878,6,6,7,0,10203,9594,4.51,22.6,77.4,94.03,,,False
+5213053,Mimoso de Goiás,Leste Goiano,Luziânia - Águas Lindas de Goiás,Águas Lindas de Goiás,2614,2614,1140,1209,250,0,3,0,12,2614,1241,43.61,89.86,10.14,47.48,,,False
+5213087,Minaçu,Norte Goiano,Porangatu - Uruaçu,Porangatu,27075,26706,14625,1476,10490,18,11,53,33,26706,22901,54.76,60.29,39.71,85.75,,,False
+5213103,Mineiros,Sul Goiano,Rio Verde,Jataí-Mineiros,70081,69766,61997,3062,4492,76,72,57,10,69766,65409,88.86,93.25,6.75,93.75,,,False
+5213400,Moiporá,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,1685,1684,69,283,1329,0,3,0,0,1684,1184,4.1,20.9,79.1,70.31,,,False
+5213509,Monte Alegre de Goiás,Norte Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,6692,6684,49,72,5722,7,0,129,705,6684,3608,0.73,1.81,98.19,53.98,,,False
+5213707,Montes Claros de Goiás,Noroeste Goiano,São Luís de Montes Belos - Iporá,Iporá,8756,8733,2017,1422,5275,16,0,3,0,8733,6238,23.1,39.38,60.62,71.43,,,False
+5213756,Montividiu,Sul Goiano,Rio Verde,Rio Verde,12521,12424,4912,903,6561,15,18,13,2,12424,9790,39.54,46.8,53.2,78.8,,,False
+5213772,Montividiu do Norte,Norte Goiano,Porangatu - Uruaçu,Porangatu,3779,3775,39,146,3559,21,0,10,0,3775,1816,1.03,4.9,95.1,48.11,,,False
+5213806,Morrinhos,Sul Goiano,Itumbiara,Caldas Novas-Morrinhos,51351,51017,29784,14137,7058,24,11,3,0,51017,45401,58.38,86.09,13.91,88.99,,,False
+5213855,Morro Agudo de Goiás,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,2456,2427,10,301,2110,2,3,1,0,2427,1886,0.41,12.81,87.19,77.71,,,False
+5213905,Mossâmedes,Centro Goiano,Goiânia,Goiás - Itapuranga,4654,4650,826,769,3033,4,7,11,0,4650,3195,17.76,34.3,65.7,68.71,,,False
+5214002,Mozarlândia,Noroeste Goiano,Goiânia,Goiás - Itapuranga,14750,14627,108,3797,10709,9,0,4,0,14627,8901,0.74,26.7,73.3,60.85,,,False
+5214051,Mundo Novo,Noroeste Goiano,Porangatu - Uruaçu,Porangatu,6189,6163,303,2350,3501,1,0,7,1,6163,2973,4.92,43.05,56.95,48.24,,,False
+5214101,Mutunópolis,Norte Goiano,Porangatu - Uruaçu,Porangatu,3564,3534,32,204,3291,4,0,1,2,3534,2244,0.91,6.68,93.32,63.5,,,False
+5214408,Nazário,Centro Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,8189,8176,152,912,7103,0,4,5,0,8176,7385,1.86,13.01,86.99,90.33,,,False
+5214507,Nerópolis,Centro Goiano,Goiânia,Goiânia,31932,31879,844,12571,18395,10,38,16,5,31879,22468,2.65,42.08,57.92,70.48,,,False
+5214606,Niquelândia,Norte Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,34964,34723,14635,5796,12848,41,810,463,130,34723,26893,42.15,58.84,41.16,77.45,,,False
+5214705,Nova América,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,2337,2337,58,1653,625,1,0,0,0,2337,1671,2.48,73.21,26.79,71.5,,,False
+5214804,Nova Aurora,Sul Goiano,Goiânia,Catalão,2101,2087,116,45,1926,0,0,0,0,2087,1869,5.56,7.71,92.29,89.55,,,False
+5214838,Nova Crixás,Noroeste Goiano,Goiânia,Goiás - Itapuranga,12815,12709,277,2534,9854,10,10,10,14,12709,7349,2.18,22.12,77.88,57.83,,,False
+5214861,Nova Glória,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,8310,8291,50,847,7388,5,0,0,1,8291,6589,0.6,10.82,89.18,79.47,,,False
+5214879,Nova Iguaçu de Goiás,Norte Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,3010,3007,26,1153,1812,10,0,5,1,3007,2204,0.86,39.21,60.79,73.3,,,False
+5214903,Nova Roma,Norte Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,3076,3069,92,48,2893,2,0,9,25,3069,2475,3.0,4.56,95.44,80.65,,,False
+5215009,Nova Veneza,Centro Goiano,Goiânia,Goiânia,9481,9444,168,2836,6420,11,0,9,0,9444,7241,1.78,31.81,68.19,76.67,,,False
+5215207,Novo Brasil,Centro Goiano,Goiânia,Goiás - Itapuranga,3527,3527,60,512,2948,5,2,0,0,3527,2549,1.7,16.22,83.78,72.27,,,False
+5215231,Novo Gama,Leste Goiano,Luziânia - Águas Lindas de Goiás,Luziânia,103804,103562,37478,31754,34074,135,51,62,8,103562,96301,36.19,66.85,33.15,92.99,-16.1249,-48.0745,True
+5215256,Novo Planalto,Noroeste Goiano,Porangatu - Uruaçu,Porangatu,3716,3710,50,20,3626,2,0,4,8,3710,2442,1.35,1.89,98.11,65.82,,,False
+5215306,Orizona,Sul Goiano,Goiânia,Pires do Rio,16399,16299,2677,2085,11245,291,0,0,1,16299,10134,16.42,29.22,70.78,62.18,,,False
+5215405,Ouro Verde de Goiás,Centro Goiano,Goiânia,Anápolis,4057,4057,42,1369,2643,0,2,1,0,4057,2769,1.04,34.78,65.22,68.25,,,False
+5215504,Ouvidor,Sul Goiano,Goiânia,Catalão,7200,7174,143,2684,4344,0,0,2,1,7174,6407,1.99,39.41,60.59,89.31,,,False
+5215603,Padre Bernardo,Leste Goiano,Luziânia - Águas Lindas de Goiás,Águas Lindas de Goiás,34967,34693,12167,13078,9359,41,2,26,20,34693,25341,35.07,72.77,27.23,73.04,,,False
+5215652,Palestina de Goiás,Sul Goiano,São Luís de Montes Belos - Iporá,Iporá,3132,3129,26,932,2166,0,3,2,0,3129,2000,0.83,30.62,69.38,63.92,,,False
+5215702,Palmeiras de Goiás,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,31858,31802,26334,3489,1931,8,27,8,5,31802,24678,82.81,93.78,6.22,77.6,,,False
+5215801,Palmelo,Sul Goiano,Goiânia,Pires do Rio,2259,2227,35,44,2145,0,0,3,0,2227,2002,1.57,3.55,96.45,89.9,,,False
+5215900,Palminópolis,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,3851,3851,54,1344,2449,0,0,4,0,3851,2799,1.4,36.3,63.7,72.68,,,False
+5216007,Panamá,Sul Goiano,Itumbiara,Itumbiara,2455,2449,133,548,1765,3,0,0,0,2449,1918,5.43,27.81,72.19,78.32,,,False
+5216304,Paranaiguara,Sul Goiano,Rio Verde,Quirinópolis,7607,7544,6918,201,416,4,1,4,0,7544,6867,91.7,94.37,5.63,91.03,,,False
+5216403,Paraúna,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,10659,10640,8245,371,2003,3,0,17,1,10640,8545,77.49,80.98,19.02,80.31,,,False
+5216452,Perolândia,Sul Goiano,Rio Verde,Jataí-Mineiros,2964,2958,474,1332,1136,11,0,4,1,2958,2287,16.02,61.05,38.95,77.32,,,False
+5216809,Petrolina de Goiás,Centro Goiano,Goiânia,Anápolis,9573,9532,1234,1412,6874,1,0,7,4,9532,6289,12.95,27.76,72.24,65.98,,,False
+5216908,Pilar de Goiás,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,2328,2328,1058,369,880,1,5,13,2,2328,1091,45.45,61.3,38.7,46.86,,,False
+5217104,Piracanjuba,Sul Goiano,Itumbiara,Piracanjuba,24883,24697,17068,2161,5387,9,44,28,0,24697,18524,69.11,77.86,22.14,75.01,,,False
+5217203,Piranhas,Noroeste Goiano,São Luís de Montes Belos - Iporá,Iporá,11712,11635,670,6241,4675,0,0,42,7,11635,9665,5.76,59.4,40.6,83.07,,,False
+5217302,Pirenópolis,Leste Goiano,Goiânia,Anápolis,26690,26518,3044,9806,13591,30,0,37,10,26518,18440,11.48,48.46,51.54,69.54,,,False
+5217401,Pires do Rio,Sul Goiano,Goiânia,Pires do Rio,32373,32061,11723,5859,14463,3,2,6,5,32061,29730,36.56,54.84,45.16,92.73,,,False
+5217609,Planaltina,Leste Goiano,Luziânia - Águas Lindas de Goiás,Águas Lindas de Goiás,105031,104157,68909,16822,18078,53,4,228,63,104157,92965,66.16,82.31,17.69,89.25,-15.2845,-47.7504,True
+5217708,Pontalina,Sul Goiano,Itumbiara,Piracanjuba,18309,18147,12936,960,4242,6,1,2,0,18147,14307,71.28,76.57,23.43,78.84,,,False
+5218003,Porangatu,Norte Goiano,Porangatu - Uruaçu,Porangatu,44317,44090,13801,6330,23902,9,1,27,20,44090,37085,31.3,45.66,54.34,84.11,,,False
+5218052,Porteirão,Sul Goiano,Rio Verde,Rio Verde,4070,4066,29,178,3854,0,4,1,0,4066,3571,0.71,5.09,94.91,87.83,,,False
+5218102,Portelândia,Sul Goiano,Rio Verde,Jataí-Mineiros,3280,3280,74,672,2528,4,0,2,0,3280,2614,2.26,22.74,77.26,79.7,,,False
+5218300,Posse,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,34914,34764,20346,3630,10520,26,28,109,105,34764,29315,58.53,68.97,31.03,84.33,,,False
+5218391,Professor Jamil,Sul Goiano,Itumbiara,Piracanjuba,3649,3638,38,162,3415,8,4,6,5,3638,2567,1.04,5.5,94.5,70.56,,,False
+5218508,Quirinópolis,Sul Goiano,Rio Verde,Quirinópolis,48447,48155,42470,1673,3941,25,15,21,10,48155,36069,88.19,91.67,8.33,74.9,,,False
+5218607,Rialma,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,12165,12071,333,1667,10057,11,0,3,0,12071,11221,2.76,16.57,83.43,92.96,,,False
+5218706,Rianápolis,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,3980,3970,28,387,3531,14,4,4,2,3970,3607,0.71,10.45,89.55,90.86,,,False
+5218789,Rio Quente,Sul Goiano,Itumbiara,Caldas Novas-Morrinhos,3864,3824,581,2403,834,0,3,3,0,3824,3279,15.19,78.03,21.97,85.75,,,False
+5218805,Rio Verde,Sul Goiano,Rio Verde,Rio Verde,225696,224756,189287,19781,15477,47,44,88,32,224756,197816,84.22,93.02,6.98,88.01,-17.7392,-51.0385,True
+5218904,Rubiataba,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,19788,19676,14070,2469,3126,9,0,0,2,19676,16882,71.51,84.06,15.94,85.8,,,False
+5219001,Sanclerlândia,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,7918,7870,3965,2462,1439,1,0,3,0,7870,6894,50.38,81.66,18.34,87.6,,,False
+5219100,Santa Bárbara de Goiás,Centro Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,6149,6149,71,1065,5013,0,0,0,0,6149,5376,1.15,18.47,81.53,87.43,,,False
+5219209,Santa Cruz de Goiás,Sul Goiano,Goiânia,Pires do Rio,3002,2999,25,45,2927,2,0,0,0,2999,1284,0.83,2.33,97.67,42.81,,,False
+5219258,Santa Fé de Goiás,Noroeste Goiano,Goiânia,Goiás - Itapuranga,4951,4936,111,984,3831,4,3,2,1,4936,3757,2.25,22.18,77.82,76.11,,,False
+5219308,Santa Helena de Goiás,Sul Goiano,Rio Verde,Rio Verde,38492,38287,35681,919,1633,0,13,40,1,38287,34480,93.19,95.59,4.41,90.06,,,False
+5219357,Santa Isabel,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,3538,3530,45,1511,1968,0,5,0,1,3530,2353,1.27,44.08,55.92,66.66,,,False
+5219407,Santa Rita do Araguaia,Sul Goiano,Rio Verde,Jataí-Mineiros,5924,5910,126,1546,4214,6,8,4,6,5910,5387,2.13,28.29,71.71,91.15,,,False
+5219456,Santa Rita do Novo Destino,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,2689,2688,55,433,2188,6,0,1,5,2688,1023,2.05,18.15,81.85,38.06,,,False
+5219506,Santa Rosa de Goiás,Centro Goiano,Goiânia,Anápolis,2820,2814,67,181,2566,0,0,0,0,2814,1923,2.38,8.81,91.19,68.34,,,False
+5219605,Santa Tereza de Goiás,Norte Goiano,Porangatu - Uruaçu,Porangatu,3293,3293,8,338,2940,1,2,2,2,3293,2798,0.24,10.51,89.49,84.97,,,False
+5219704,Santa Terezinha de Goiás,Norte Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,10645,10603,345,3755,6464,14,0,21,4,10603,5059,3.25,38.67,61.33,47.71,,,False
+5219712,Santo Antônio da Barra,Sul Goiano,Rio Verde,Rio Verde,4267,4262,20,119,4120,0,0,3,0,4262,3230,0.47,3.26,96.74,75.79,,,False
+5219738,Santo Antônio de Goiás,Centro Goiano,Goiânia,Goiânia,7386,7381,36,3123,4222,0,0,0,0,7381,6053,0.49,42.8,57.2,82.01,,,False
+5219753,Santo Antônio do Descoberto,Leste Goiano,Luziânia - Águas Lindas de Goiás,Luziânia,72127,71867,35714,16362,19685,29,9,52,16,71867,60974,49.69,72.46,27.54,84.84,,,False
+5219803,São Domingos,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,9711,9671,69,1207,8180,136,2,36,41,9671,6939,0.71,13.19,86.81,71.75,,,False
+5219902,São Francisco de Goiás,Centro Goiano,Goiânia,Anápolis,6378,6358,225,2076,4031,24,1,1,0,6358,4943,3.54,36.19,63.81,77.74,,,False
+5220009,São João d'Aliança,Norte Goiano,Luziânia - Águas Lindas de Goiás,Flores de Goiás,14041,13526,817,2421,10174,41,0,12,61,13526,8724,6.04,23.94,76.06,64.5,,,False
+5220058,São João da Paraúna,Sul Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,1774,1774,1239,88,443,0,0,4,0,1774,1178,69.84,74.8,25.2,66.4,,,False
+5220108,São Luís de Montes Belos,Centro Goiano,São Luís de Montes Belos - Iporá,São Luís de Montes Belos,33852,33653,24552,3613,5469,17,1,0,1,33653,29836,72.96,83.69,16.31,88.66,,,False
+5220157,São Luiz do Norte,Centro Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,4837,4832,58,782,3969,5,0,6,12,4832,2123,1.2,17.38,82.62,43.94,,,False
+5220207,São Miguel do Araguaia,Noroeste Goiano,Porangatu - Uruaçu,Porangatu,21900,21729,9504,7240,4883,61,0,26,15,21729,13921,43.74,77.06,22.94,64.07,,,False
+5220264,São Miguel do Passa Quatro,Sul Goiano,Goiânia,Anápolis,4464,4366,362,1917,2081,3,0,3,0,4366,2821,8.29,52.2,47.8,64.61,,,False
+5220280,São Patrício,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,2143,2136,27,1806,300,0,0,2,1,2136,1423,1.26,85.81,14.19,66.62,,,False
+5220405,São Simão,Sul Goiano,Rio Verde,Quirinópolis,17020,16978,14776,469,1721,0,0,10,2,16978,16110,87.03,89.79,10.21,94.89,,,False
+5220454,Senador Canedo,Centro Goiano,Goiânia,Goiânia,155635,155345,17087,77633,60510,48,8,34,25,155345,142432,11.0,60.97,39.03,91.69,-16.7046,-49.1073,True
+5220504,Serranópolis,Sul Goiano,Rio Verde,Jataí-Mineiros,8027,7933,225,6364,1319,7,4,11,3,7933,6429,2.84,83.06,16.94,81.04,,,False
+5220603,Silvânia,Sul Goiano,Goiânia,Anápolis,22245,22098,12275,2813,6938,42,7,20,3,22098,14617,55.55,68.28,31.72,66.15,,,False
+5220686,Simolândia,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,5742,5725,76,5205,414,0,4,7,19,5725,5123,1.33,92.24,7.76,89.48,,,False
+5220702,Sítio d'Abadia,Leste Goiano,Luziânia - Águas Lindas de Goiás,Posse-Campos Belos,2927,2914,120,1850,926,3,0,15,0,2914,1713,4.12,67.6,32.4,58.79,,,False
+5221007,Taquaral de Goiás,Centro Goiano,Goiânia,Inhumas - Itaberaí - Anicuns,4026,4018,105,0,3907,2,0,4,0,4018,3268,2.61,2.61,97.39,81.33,,,False
+5221080,Teresina de Goiás,Norte Goiano,Luziânia - Águas Lindas de Goiás,Flores de Goiás,2701,2698,301,31,2222,3,0,7,134,2698,2047,11.16,12.31,87.69,75.87,,,False
+5221197,Terezópolis de Goiás,Centro Goiano,Goiânia,Goiânia,7944,7935,4523,1484,1911,0,0,6,11,7935,6065,57.0,75.7,24.3,76.43,,,False
+5221304,Três Ranchos,Sul Goiano,Goiânia,Catalão,2921,2914,921,273,1716,0,0,2,2,2914,2159,31.61,40.97,59.03,74.09,,,False
+5221403,Trindade,Centro Goiano,Goiânia,Goiânia,142431,141568,68699,29435,43349,24,5,50,6,141568,122883,48.53,69.32,30.68,86.8,-16.6402,-49.5448,True
+5221452,Trombas,Norte Goiano,Porangatu - Uruaçu,Porangatu,3120,3116,47,38,3022,1,0,2,6,3116,2010,1.51,2.73,97.27,64.51,,,False
+5221502,Turvânia,Centro Goiano,São Luís de Montes Belos - Iporá,Palmeiras de Goiás,4480,4470,11,4176,283,0,0,0,0,4470,3495,0.25,93.67,6.33,78.19,,,False
+5221551,Turvelândia,Sul Goiano,Rio Verde,Rio Verde,4985,4985,73,3324,1587,0,0,1,0,4985,3969,1.46,68.14,31.86,79.62,,,False
+5221577,Uirapuru,Noroeste Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,2798,2797,23,65,2690,0,0,12,7,2797,1755,0.82,3.15,96.85,62.75,,,False
+5221601,Uruaçu,Norte Goiano,Porangatu - Uruaçu,Uruaçu - Niquelândia,42546,42343,24458,7646,10187,14,4,30,4,42343,34644,57.76,75.82,24.18,81.82,,,False
+5221700,Uruana,Centro Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,13729,13620,779,750,12057,22,3,9,0,13620,11404,5.72,11.23,88.77,83.73,,,False
+5221809,Urutaí,Sul Goiano,Goiânia,Pires do Rio,3553,3547,12,289,3238,6,2,0,0,3547,2405,0.34,8.49,91.51,67.8,,,False
+5221858,Valparaíso de Goiás,Leste Goiano,Luziânia - Águas Lindas de Goiás,Luziânia,198861,198531,71324,99341,27513,55,197,101,0,198531,185052,35.93,85.96,14.04,93.21,-16.0847,-47.9885,True
+5221908,Varjão,Sul Goiano,Goiânia,Goiânia,3716,3716,10,859,2838,5,0,4,0,3716,2159,0.27,23.39,76.61,58.1,,,False
+5222005,Vianópolis,Sul Goiano,Goiânia,Anápolis,14956,14889,2349,7440,5069,5,6,14,6,14889,10998,15.78,65.75,34.25,73.87,,,False
+5222054,Vicentinópolis,Sul Goiano,Itumbiara,Piracanjuba,8768,8665,69,66,8505,1,23,1,0,8665,7912,0.8,1.56,98.44,91.31,,,False
+5222203,Vila Boa,Leste Goiano,Luziânia - Águas Lindas de Goiás,Flores de Goiás,4215,4181,206,2759,1166,10,0,15,25,4181,3153,4.93,70.92,29.08,75.41,,,False
+5222302,Vila Propício,Leste Goiano,Porangatu - Uruaçu,Ceres - Rialma - Goianésia,5815,5808,44,1084,4669,2,0,7,2,5808,2931,0.76,19.42,80.58,50.46,,,False
