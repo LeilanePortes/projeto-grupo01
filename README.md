@@ -24,8 +24,8 @@ O projeto retoma o trabalho de limpeza de dados ([`notebooks/00_limpeza_anapolis
 | SIDRA, Censo 2022, tabela 4714 | IBGE | [tabela 4714](https://sidra.ibge.gov.br/tabela/4714) · [API](https://apisidra.ibge.gov.br) | API → JSON | 03/12/2026 | População residente por município e recorte do estudo |
 | SIDRA, Censo 2022, tabela 9397 | IBGE | [tabela 9397](https://sidra.ibge.gov.br/tabela/9397) | API → JSON | 03/12/2026 | Moradores por tipo de esgotamento sanitário |
 | SIDRA, Censo 2022, tabela 6909 | IBGE | [tabela 6909](https://sidra.ibge.gov.br/tabela/6909) | API → JSON | 03/12/2026 | Moradores por forma de abastecimento de água |
-| Open-Meteo Historical Weather API | Open-Meteo (reanálise ERA5, Copernicus) | [documentação](https://open-meteo.com/en/docs/historical-weather-api) | API → JSON | __/12/2026 | Chuva e temperatura diárias, agregadas por semana epidemiológica |
-| API de Localidades e API de Malhas | IBGE | [Localidades](https://servicodados.ibge.gov.br/api/docs/localidades) · [Malhas](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3) | API → JSON | __/12/2026 | Municípios e regiões de Goiás e o centroide de cada município, usado nas coordenadas do Open-Meteo |
+| Open-Meteo Historical Weather API | Open-Meteo (reanálise ERA5, Copernicus) | [documentação](https://open-meteo.com/en/docs/historical-weather-api) | API → JSON | 03/12/2026 | Chuva e temperatura diárias, agregadas por semana epidemiológica |
+| API de Localidades e API de Malhas | IBGE | [Localidades](https://servicodados.ibge.gov.br/api/docs/localidades) · [Malhas](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3) | API → JSON | 03/12/2026 | Municípios e regiões de Goiás e o centroide de cada município, usado nas coordenadas do Open-Meteo |
 
 A URL exata e a data de cada arquivo baixado ficam em [`dados/brutos/registro_coleta.csv`](dados/brutos/registro_coleta.csv). A seção 5.4 do notebook 01 resume essas datas por fonte.
 
