@@ -61,6 +61,7 @@ projeto-grupo01/
 
 1. Clone o repositório no seu Google Drive com o notebook auxiliar `colab_github.ipynb`. O repositório fica em `Meu Drive/projeto-grupo01`.
 2. No Drive, abra `projeto-grupo01/notebooks/01_extracao_integracao.ipynb` com o Colab e execute tudo (Ambiente de execução → Executar tudo). O notebook monta o Drive e grava os arquivos dentro do repositório.
+   Depois, faça o mesmo com `02_etl_sql.ipynb`, que lê `dados/tratados/`, cria o banco `dados/projeto.db` e gera `sql/consultas.sql`.
 3. Volte ao notebook auxiliar para enviar as mudanças ao GitHub (commit e push).
 
 **Localmente (Jupyter):**
@@ -69,6 +70,7 @@ projeto-grupo01/
 pip install -r requirements.txt
 cd notebooks
 jupyter notebook 01_extracao_integracao.ipynb   # Kernel → Restart & Run All
+jupyter notebook 02_etl_sql.ipynb               # depois do 01: cria dados/projeto.db e sql/consultas.sql
 ```
 
 As respostas das APIs ficam salvas em `dados/brutos/`, então o notebook roda do início ao fim sem acessar a internet. Para refazer a coleta, use `ATUALIZAR_DADOS = True` na célula de configuração. A primeira coleta do Open-Meteo leva cerca de 5 minutos por causa do limite de uso gratuito da API.
@@ -79,7 +81,7 @@ As respostas das APIs ficam salvas em `dados/brutos/`, então o notebook roda do
 |---|---|---|
 | Trabalho de limpeza (Anápolis) | `notebooks/00_limpeza_anapolis.ipynb` | entregue em 16/10/2026 |
 | CP1: fontes e primeiro merge validado | `notebooks/01_extracao_integracao.ipynb` | entregue |
-| CP2: banco SQLite e consultas | `notebooks/02_etl_sql.ipynb`, `sql/consultas.sql` | a fazer |
+| CP2: banco SQLite e consultas | `notebooks/02_etl_sql.ipynb`, `sql/consultas.sql`, `dados/projeto.db` | entregue (versão parcial do notebook 02) |
 | CP3: perguntas, hipóteses e painel | `notebooks/03_eda_visualizacao.ipynb` | a fazer |
 | Entrega final | resumo executivo, slides e vídeo do pitch | a fazer |
 
