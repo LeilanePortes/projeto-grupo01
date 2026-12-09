@@ -5,7 +5,7 @@
 -- =====================================================================
 
 -- ---------------------------------------------------------------------
--- Esquema: tabelas (criadas antes da carga com df.to_sql) e visão
+-- Esquema: tabelas (criadas antes da carga com df.to_sql) e visões
 -- ---------------------------------------------------------------------
 CREATE TABLE IF NOT EXISTS dim_municipio (
     geocode               INTEGER PRIMARY KEY,         -- código IBGE do município (7 dígitos)
@@ -88,6 +88,32 @@ SELECT d.geocode, m.municipio, m.regiao_intermediaria,
 FROM dengue_semanal AS d
 JOIN clima_semanal  AS c ON c.geocode = d.geocode AND c.se = d.se
 JOIN dim_municipio  AS m ON m.geocode = d.geocode;
+
+CREATE VIEW IF NOT EXISTS vw_eda_semanal AS
+WITH base AS (
+    SELECT d.geocode, m.municipio, m.regiao_intermediaria,
+           d.se, d.ano, d.semana, d.data_ini_se,
+           CAST(strftime('%m', date(d.data_ini_se, '+3 days')) AS INTEGER) AS mes,
+           d.casos,
+           d.casos * 100000.0 / m.populacao_2022                           AS incidencia_100k,
+           d.nivel, d.rt,
+           c.chuva_mm, c.dias_chuvosos, c.temp_media_c, c.temp_max_c, c.temp_min_c,
+           m.populacao_2022, m.pct_esgoto_precario, m.pct_esgoto_adequado, m.pct_agua_rede
+    FROM dengue_semanal AS d
+    JOIN clima_semanal  AS c ON c.geocode = d.geocode AND c.se = d.se
+    JOIN dim_municipio  AS m ON m.geocode = d.geocode
+)
+SELECT *,
+       CASE
+           WHEN pct_esgoto_precario < 15 THEN 'bom'
+           WHEN pct_esgoto_precario < 30 THEN 'intermediário'
+           ELSE 'ruim'
+       END                          AS faixa_saneamento,
+       SUM(chuva_mm)     OVER w4    AS chuva_4sem_mm,
+       AVG(temp_media_c) OVER w4    AS temp_4sem_c,
+       COUNT(*)          OVER w4    AS semanas_na_janela
+FROM base
+WINDOW w4 AS (PARTITION BY geocode ORDER BY se ROWS BETWEEN 3 PRECEDING AND CURRENT ROW);
 
 
 -- ---------------------------------------------------------------------
@@ -255,3 +281,79 @@ SELECT quartil_chuva,
 FROM quartis
 GROUP BY quartil_chuva
 ORDER BY quartil_chuva;
+
+
+-- ---------------------------------------------------------------------
+-- q7_alerta_por_faixa_saneamento
+-- ---------------------------------------------------------------------
+-- Q7. Quais municípios passaram 10 semanas ou mais em alerta laranja ou vermelho num mesmo ano,
+-- e em que faixa de saneamento eles estão?
+-- CASE WHEN: cria a faixa de saneamento a partir do % de moradores com esgoto precário (Censo 2022).
+-- HAVING: mantém só os grupos (município, ano) com 10+ semanas de alerta alto, depois da contagem.
+SELECT m.municipio,
+       CASE
+           WHEN m.pct_esgoto_precario < 15 THEN '1. bom (menos de 15% precário)'
+           WHEN m.pct_esgoto_precario < 30 THEN '2. intermediário (15% a 30%)'
+           ELSE '3. ruim (30% ou mais)'
+       END                                            AS faixa_saneamento,
+       d.ano,
+       SUM(CASE WHEN d.nivel >= 3 THEN 1 ELSE 0 END)  AS semanas_alerta_alto,
+       SUM(d.casos)                                   AS casos
+FROM dengue_semanal AS d
+JOIN dim_municipio  AS m ON m.geocode = d.geocode
+GROUP BY m.municipio, faixa_saneamento, d.ano
+HAVING semanas_alerta_alto >= 10
+ORDER BY d.ano, semanas_alerta_alto DESC;
+
+
+-- ---------------------------------------------------------------------
+-- q8_ranking_anual_incidencia
+-- ---------------------------------------------------------------------
+-- Q8. Em cada ano, quais foram os 3 municípios com maior incidência (casos por 100 mil habitantes)
+-- e quanto a incidência de cada um variou em relação ao ano anterior?
+-- CTE anual: incidência por município e ano. RANK: posição no ano. LAG: valor do ano anterior.
+WITH anual AS (
+    SELECT d.geocode, m.municipio, d.ano,
+           SUM(d.casos) * 100000.0 / m.populacao_2022 AS incidencia_100k
+    FROM dengue_semanal AS d
+    JOIN dim_municipio  AS m ON m.geocode = d.geocode
+    GROUP BY d.geocode, m.municipio, d.ano, m.populacao_2022
+),
+ranqueado AS (
+    SELECT *,
+           RANK() OVER (PARTITION BY ano ORDER BY incidencia_100k DESC)  AS posicao,
+           LAG(incidencia_100k) OVER (PARTITION BY geocode ORDER BY ano) AS incidencia_ano_anterior
+    FROM anual
+)
+SELECT ano,
+       posicao,
+       municipio,
+       ROUND(incidencia_100k, 0)                                    AS incidencia_100k,
+       ROUND(incidencia_ano_anterior, 0)                            AS incidencia_ano_anterior,
+       ROUND((incidencia_100k / incidencia_ano_anterior - 1) * 100) AS variacao_pct
+FROM ranqueado
+WHERE posicao <= 3
+ORDER BY ano, posicao;
+
+
+-- ---------------------------------------------------------------------
+-- q9_incidencia_por_regiao
+-- ---------------------------------------------------------------------
+-- Q9. Qual foi a incidência de dengue em cada região intermediária de Goiás, por ano epidemiológico?
+-- Texto: TRIM e REPLACE padronizam o nome da região para exibição.
+-- Data: strftime('%Y', data_ini_se) dá o ano civil do início da semana; conta quantas semanas
+-- começam num ano civil diferente do ano epidemiológico.
+SELECT REPLACE(TRIM(m.regiao_intermediaria), ' - ', ' / ')               AS regiao,
+       d.ano                                                             AS ano_epidemiologico,
+       COUNT(DISTINCT d.geocode)                                         AS municipios,
+       SUM(d.casos)                                                      AS casos,
+       ROUND(SUM(d.casos) * 100000.0
+             / (SELECT SUM(m2.populacao_2022) FROM dim_municipio AS m2
+                WHERE m2.regiao_intermediaria = m.regiao_intermediaria AND m2.no_recorte = 1), 0)
+                                                                         AS incidencia_100k,
+       SUM(CASE WHEN CAST(strftime('%Y', d.data_ini_se) AS INTEGER) <> d.ano THEN 1 ELSE 0 END)
+                                                                         AS semanas_com_ano_civil_diferente
+FROM dengue_semanal AS d
+JOIN dim_municipio  AS m ON m.geocode = d.geocode
+GROUP BY m.regiao_intermediaria, d.ano
+ORDER BY regiao, ano_epidemiologico;

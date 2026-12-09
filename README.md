@@ -81,8 +81,8 @@ As respostas das APIs ficam salvas em `dados/brutos/`, então o notebook roda do
 |---|---|---|
 | Trabalho de limpeza (Anápolis) | `notebooks/00_limpeza_anapolis.ipynb` | entregue em 16/10/2026 |
 | CP1: fontes e primeiro merge validado | `notebooks/01_extracao_integracao.ipynb` | entregue |
-| CP2: banco SQLite e consultas | `notebooks/02_etl_sql.ipynb`, `sql/consultas.sql`, `dados/projeto.db` | entregue (versão parcial do notebook 02) |
-| CP3: perguntas, hipóteses e painel | `notebooks/03_eda_visualizacao.ipynb` | a fazer |
+| CP2: banco SQLite e consultas | `notebooks/02_etl_sql.ipynb`, `sql/consultas.sql`, `dados/projeto.db` | entregue |
+| CP3: perguntas, hipóteses e painel | `notebooks/02_etl_sql.ipynb` (9 consultas, VIEW final e conferência com Pandas), `notebooks/03_eda_visualizacao.ipynb` (versão parcial), `figuras/` | entregue |
 | Entrega final | resumo executivo, slides e vídeo do pitch | a fazer |
 
 **Vídeo do pitch:** _link a incluir na entrega final_
