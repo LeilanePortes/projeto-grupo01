@@ -2,7 +2,7 @@
 
 Projeto Final da 3ª VA de Data Science, do curso de Engenharia de Software da UniEVANGÉLICA. Grupo 1, Turma B.
 
-**🎥 Vídeo do pitch:** COLE_AQUI_O_LINK_DO_VIDEO
+**🎥 Vídeo do pitch:** https://youtu.be/-DS7V-lJ9Cc
 
 **Pergunta-guia:** chuva, calor e saneamento ajudam a explicar onde e quando a dengue explode em Goiás?
 
