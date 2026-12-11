@@ -1,6 +1,6 @@
 # Vídeo do pitch
 
-**Link:** COLE_AQUI_O_LINK_DO_VIDEO
+**Link:** https://youtu.be/-DS7V-lJ9Cc
 
 Pitch de 5 a 7 minutos do Grupo 1 (Turma B) para a Superintendência de Vigilância em Saúde da SES-GO e as secretarias municipais de saúde, com os slides de [`pitch_slides.pdf`](pitch_slides.pdf).
 
